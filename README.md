@@ -1,3 +1,5 @@
+[![CI/CD](https://github.com/bngferoz/springboot-rag/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/bngferoz/springboot-rag/actions/workflows/ci-cd.yml)
+
 # springboot-rag
 
 Java / Spring Boot 4.2 / Spring AI 2.1 learning project: chat and RAG against an Ollama LLM served from a GCP VM.
